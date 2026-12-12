@@ -1,2 +1,6 @@
-# ray-keyboard
-Ray Keyboard updates
+# Ray Keyboard
+
+ملفات تحديث تطبيق Ray Keyboard فقط. التطبيق يتحقق من هنا لحاله ويحدّث نفسه.
+
+- [سياسة الخصوصية](PRIVACY.md)
+- آخر نسخة: من قسم **Releases**.
