@@ -14,6 +14,7 @@ Ray Keyboard كيبورد عربي وإنجليزي. هذي الصفحة تشر�
 | الميزة | وش يُرسل | لمين | متى |
 |---|---|---|---|
 | «ساعدني» (رد، ترجمة، تصحيح…) | النص اللي تختاره، أو المحادثة الظاهرة إذا فعّلت «قراءة المحادثة» | Google Gemini | بس لما تضغط الزر |
+| «وش فاتني؟» | رسائل المحادثة المفتوحة (لين ١٢ شاشة لفوق تقريباً) عشان تطلع لك خلاصتها | Google Gemini | بس لما تضغط الزر |
 | إكمال الجملة (مطفأ افتراضياً) | آخر ما كتبته في الخانة | Google Gemini | بس لو فعّلته بنفسك |
 | الكتابة الصوتية | صوتك | خدمة التعرّف على الكلام في جوالك (غالباً Google) | بس وأنت ضاغط المايك |
 | الدعم الفني | رسالتك وموديل جوالك ونسخة التطبيق، وطريقة التواصل لو كتبتها | نموذج Google Forms | بس لما ترسل تذكرة |
@@ -25,7 +26,7 @@ Ray Keyboard كيبورد عربي وإنجليزي. هذي الصفحة تشر�
 
 ## الأذونات
 - **المايكروفون**: للكتابة الصوتية فقط.
-- **قراءة المحادثة** (خدمة إمكانية الوصول، اختيارية ومطفأة افتراضياً): تقرأ نص المحادثة الظاهرة عشان تقترح الرد، وما تقرأ شي ثاني ولا تضغط أي زر بدالك. تقدر تطفيها في أي وقت من إعدادات الجوال.
+- **قراءة المحادثة** (خدمة إمكانية الوصول، اختيارية ومطفأة افتراضياً): تقرأ نص المحادثة الظاهرة عشان تقترح الرد. ولما تضغط «وش فاتني؟» تمرّر المحادثة لفوق عشان تقرأ الرسائل السابقة ثم ترجعها مكانها. ما تضغط أي زر بدالك ولا ترسل شي. تقدر تطفيها في أي وقت من إعدادات الجوال.
 - **تثبيت التحديثات**: عشان يحدّث التطبيق نفسه (النسخة اللي برّا المتجر فقط).
 
 ## حذف بياناتك
@@ -42,5 +43,5 @@ Ray Keyboard كيبورد عربي وإنجليزي. هذي الصفحة تشر�
 - Text is sent to **Google Gemini** only when you tap an AI button in «ساعدني», or if you turn on sentence completion yourself (off by default).
 - Voice typing uses your device's speech recognition service. Support tickets are sent to Google Forms only when you submit one. Update checks contact GitHub.
 - No ads, no trackers, no analytics, no data sales. All traffic is HTTPS.
-- The optional accessibility service only reads the visible chat text to suggest replies; it performs no actions.
+- The optional accessibility service reads the visible chat text to suggest replies. When you tap «وش فاتني؟» it scrolls the open chat up to read earlier messages, then scrolls back; it never taps or sends anything.
 - Uninstall the app or clear its data to delete everything.
